@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- **Release binaries**: a `v*` tag builds `mdbook-termlink` for Linux (x86_64 and aarch64, musl), macOS (aarch64 and x86_64) and Windows (x86_64), and attaches the archives with their SHA-256 files to a GitHub release, so the preprocessor installs without a Rust toolchain (for example `mise use github:martynovs/mdbook-termlink`).
+- **Release binaries**: a `v*` tag builds `mdbook-termlink` for Linux (x86_64 and aarch64, musl), macOS (aarch64) and Windows (x86_64), and attaches the archives with their SHA-256 files to a GitHub release, so the preprocessor installs without a Rust toolchain (for example `mise use github:martynovs/mdbook-termlink`).
 
 ### Changed
 
