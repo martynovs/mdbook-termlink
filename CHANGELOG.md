@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-30
+
+### Added
+
+- **Release binaries**: a `v*` tag builds `mdbook-termlink` for Linux (x86_64 and aarch64, musl), macOS (aarch64 and x86_64) and Windows (x86_64), and attaches the archives with their SHA-256 files to a GitHub release, so the preprocessor installs without a Rust toolchain (for example `mise use github:martynovs/mdbook-termlink`).
+
+### Changed
+
+- The crates.io publish workflow runs only in the upstream repository.
+
 ### Fixed
 
 - **Definitions that wrap over lines or paragraphs**: a soft or hard line break and the end of a paragraph inside a definition are read as a space. Words on either side of a break were joined ("amountof"), in the tooltip and in the definition the preprocessor keeps.

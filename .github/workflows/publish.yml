@@ -29,6 +29,7 @@ jobs:
   # Validate the package before publishing
   # ===========================================
   validate:
+    if: github.repository == 'rubentalstra/mdbook-termlink'
     name: Validate Package
     runs-on: ubuntu-latest
     permissions:
@@ -119,7 +120,7 @@ jobs:
       contents: read
       id-token: write
     # Skip publish on dry run
-    if: ${{ !inputs.dry_run }}
+    if: ${{ github.repository == 'rubentalstra/mdbook-termlink' && !inputs.dry_run }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
